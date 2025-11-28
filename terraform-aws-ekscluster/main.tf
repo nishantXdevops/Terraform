@@ -7,6 +7,7 @@ locals {
   azs = slice(data.aws_availability_zones.available.names, 0, 2)
 }
 
+
 # -------------------------
 # VPC & Private Subnets
 # -------------------------
@@ -56,7 +57,7 @@ resource "aws_security_group" "eks_nodes" {
 }
 
 # -------------------------
-# IAM Roles
+# IAM Roles 
 # -------------------------
 data "aws_iam_policy_document" "eks_assume_role" {
   statement {
